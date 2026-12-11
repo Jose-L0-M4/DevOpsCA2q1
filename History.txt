@@ -1,565 +1,626 @@
-    1  git log --oneline
-    2  git tag V1 0e7c078
-    3  git tag
-    4  git log --oneline
-    5  git push origin V1   
-    6  ls ~/.ssh
-    7  ls ~/.ssh/id_rsa.pub 
-    8  cat ~/.ssh/id_rsa.pub 
-    9  cat git_github_commands_cheat_sheet.txt 
-   10  ls
-   11  ssh-keygen -t rsa 
-   12  cd .ssh/
-   13  ls
-   14  cd id_
-   15  ls id_rsa
-   16  cat id_rsa
-   17  cat id_rsa.pub 
-   18  ls
-   19  ls known_hosts
-   20  ls -a
-   21  ls ..
-   22  ls .
-   23  cd ..
-   24  ls
-   25  mv gi
-   26  mv git_github_commands_cheat_sheet.txt devops/
-   27  ls
-   28  cat hello_its_me
-   29  cat hello_its_me.pub 
-   30  rm hello_its*
-   31  ls
-   32  cd devops/
-   33  ls
-   34  cat git_github_commands_cheat_sheet.txt 
-   35  cd ..
-   36  ls
-   37  cd devops/
-   38  ls
-   39  cat git_github_commands_cheat_sheet.txt 
-   40  ls
-   41  ccd devops/
-   42  cd devops/
-   43  ls
-   44  mkdir CA
-   45  ls 
-   46  mkdir CA1
-   47  cd CA1
-   48  git clone git@github.com:pearse1104/CA1-SOFTWARE.git
-   49  ls
-   50  cd CA1-SOFTWARE/
-   51  ls
-   52  bash user-setup.sh 
+    1  mkdir Q2 
+    2  cd Q2
+    3  git remote rm origin
+    4  git remote rm
+    5  git remote
+    6  git clone git@github.com:pearse1104/x00220311.git
+    7  cd ..
+    8  git clone git@github.com:pearse1104/x00220311.git
+    9  ls
+   10  rm Q2
+   11  rm -rf Q2
+   12  ls
+   13  cd x00220311/
+   14  ls
+   15  cd ..
+   16  ls CA1-SOFTWARE/
+   17  cp CA1-SOFTWARE/user-setup.sh x00220311/
+   18  cd x00220311/
+   19  bash user-setup.sh 
+   20  git remote add origin main git@github.com:pearse1104/x00220311.git
+   21  ls
+   22  git remote rm 
+   23  git remote 
+   24  git remote rm origin 
+   25  git remote add  main origin  git@github.com:pearse1104/x00220311.git
+   26  gh auth 
+   27  git remote add origin  git@github.com:pearse1104/x00220311.git
+   28  git push
+   29  git push --set-upstream origin main
+   30  git add .
+   31  git commit -m "change V2"
+   32  git push --set-upstream origin main
+   33  git checkout -b myCA1branch
+   34  git branch 
+   35  vi user.txt 
+   36  git add .
+   37  git commit -m "version2"
+   38  git push --set-upstream origin myCA1branch
+   39  ls
+   40  git switch main
+   41  git merge myCA1branch 
+   42  history > history.txt 
+   43  git add .
+   44  git commit -m "V3"
+   45  git push main
+   46  git push
+   47  ls
+   48  cd adv_database/
+   49  LS
+   50  ls
+   51  mkdir week8
+   52  cd week8
    53  ls
-   54  cat user
-   55  cat user.txt 
-   56  git init 
-   57  git add .
-   58  git commit -m "first commit"
-   59  git brach
-   60  git status
-   61  git remote add origin git@github.com:Jose-L0-M4/devopsCA1sw.git
-   62  git remote rm 
-   63  git remote add origin git@github.com:Jose-L0-M4/devopsCA1sw.git
-   64  git remote
-   65  git push 
-   66  git remote rm 
-   67  git remote rm pearse1104/CA1-SOFTWARE.git
-   68  git remote rm origin 
-   69  git remote add origin git@github.com:Jose-L0-M4/devopsCA1sw.git
-   70  git push 
-   71  ls
-   72  cd..
-   73  cd ..
-   74  mkdir Q2 
-   75  cd Q2
-   76  git remote rm origin
-   77  git remote rm
-   78  git remote
-   79  git clone git@github.com:pearse1104/x00220311.git
-   80  cd ..
-   81  git clone git@github.com:pearse1104/x00220311.git
-   82  ls
-   83  rm Q2
-   84  rm -rf Q2
-   85  ls
-   86  cd x00220311/
-   87  ls
-   88  cd ..
-   89  ls CA1-SOFTWARE/
-   90  cp CA1-SOFTWARE/user-setup.sh x00220311/
-   91  cd x00220311/
-   92  bash user-setup.sh 
-   93  git remote add origin main git@github.com:pearse1104/x00220311.git
-   94  ls
-   95  git remote rm 
-   96  git remote 
-   97  git remote rm origin 
-   98  git remote add  main origin  git@github.com:pearse1104/x00220311.git
-   99  gh auth 
-  100  git remote add origin  git@github.com:pearse1104/x00220311.git
-  101  git push
-  102  git push --set-upstream origin main
+   54  docker run -it ubuntu bash
+   55  docker run -d --name redis -p 6379:6379 redis:latest
+   56  docker ps -a
+   57  docker exec -it redis redis-cli
+   58  docker run --name redis-tutorial -p 6379:6379 -d redis:latest
+   59  docker exec -it redis redis-cli
+   60  docker stop redis-tutorial
+   61  docker rm redis-tutorial
+   62  docker ps -a
+   63  docker ps
+   64  docker exec -it redis redis-cli
+   65  docker stop redis-tutorial
+   66  docker stop red
+   67  docker stop  b36e
+   68  docker rm b36e
+   69  docker ps -a
+   70  docker run --name redis-tutorial -p 6379:6379 -d redis:latest
+   71  docker exec -it redis redis-cli
+   72  docker ps -a
+   73  docker exec -it redis redis-cli
+   74  docker exec -it redis_tutorial  redis-cli
+   75  gh auth
+   76  gh auth login
+   77  gh auth logout
+   78  gh auth login
+   79  gh auth status
+   80  gh repo create lab9 --public
+   81  ls
+   82  cd devops/
+   83  ls
+   84  mkdir week9
+   85  cd week9
+   86  git init 
+   87  git remote
+   88  git remote add origin https://github.com/Jose-L0-M4/lab9
+   89  git remote
+   90  gh repo view
+   91  ls
+   92  vi validate-data.py
+   93  ls
+   94  /. validate-data.py 
+   95  python3 --version
+   96  python3 validate-data.py 
+   97  gh issue create\ --title "create yalm test script"\ --body "Create yalm" --label "enhacement"\ --assignee "@me"
+   98  gh issue create \ --title "create yalm test script"\ --body "Create yalm" --label "enhacement"\ --assignee "@me"
+   99  gh issue create \ --title "create yalm test script" \ --body "Create yalm" --label "enhacement" \ --assignee "@me"
+  100  gh issue create --title "create yaml test script" --body "Create a GitHub Actions YAML workflow." --label "enhancement" --assignee "@me"
+  101  gh issue list
+  102  ls 
   103  git add .
-  104  git commit -m "change V2"
-  105  git push --set-upstream origin main
-  106  git checkout -b myCA1branch
-  107  git branch 
-  108  vi user.txt 
-  109  git add .
-  110  git commit -m "version2"
-  111  git push --set-upstream origin myCA1branch
+  104  git commit -m "first commit"
+  105  git push
+  106  branch -m main
+  107  git branch -m main
+  108  git push --set-upstream origin main
+  109  ls
+  110  ls .github
+  111  vi basictests.yml
   112  ls
-  113  git switch main
-  114  git merge myCA1branch 
-  115  history > history.txt 
-  116  git add .
-  117  git commit -m "V3"
-  118  git push main
-  119  git push
+  113  ls -a
+  114  mkdir -p .github/workflows
+  115  man mkdir
+  116  mkdir --help
+  117  ls
+  118  ls -a
+  119  cd .github/
   120  ls
-  121  cd adv_database/
-  122  LS
-  123  ls
-  124  mkdir week8
-  125  cd week8
+  121  cd workflows/
+  122  ls
+  123  vi basictests.yml
+  124  ls ../..
+  125  cd ../..
   126  ls
-  127  docker run -it ubuntu bash
-  128  docker run -d --name redis -p 6379:6379 redis:latest
-  129  docker ps -a
-  130  docker exec -it redis redis-cli
-  131  docker run --name redis-tutorial -p 6379:6379 -d redis:latest
-  132  docker exec -it redis redis-cli
-  133  docker stop redis-tutorial
-  134  docker rm redis-tutorial
-  135  docker ps -a
-  136  docker ps
-  137  docker exec -it redis redis-cli
-  138  docker stop redis-tutorial
-  139  docker stop red
-  140  docker stop  b36e
-  141  docker rm b36e
-  142  docker ps -a
-  143  docker run --name redis-tutorial -p 6379:6379 -d redis:latest
-  144  docker exec -it redis redis-cli
-  145  docker ps -a
-  146  docker exec -it redis redis-cli
-  147  docker exec -it redis_tutorial  redis-cli
-  148  gh auth
-  149  gh auth login
-  150  gh auth logout
-  151  gh auth login
-  152  gh auth status
-  153  gh repo create lab9 --public
-  154  ls
-  155  cd devops/
-  156  ls
-  157  mkdir week9
-  158  cd week9
-  159  git init 
-  160  git remote
-  161  git remote add origin https://github.com/Jose-L0-M4/lab9
-  162  git remote
-  163  gh repo view
-  164  ls
-  165  vi validate-data.py
-  166  ls
-  167  /. validate-data.py 
-  168  python3 --version
-  169  python3 validate-data.py 
-  170  gh issue create\ --title "create yalm test script"\ --body "Create yalm" --label "enhacement"\ --assignee "@me"
-  171  gh issue create \ --title "create yalm test script"\ --body "Create yalm" --label "enhacement"\ --assignee "@me"
-  172  gh issue create \ --title "create yalm test script" \ --body "Create yalm" --label "enhacement" \ --assignee "@me"
-  173  gh issue create --title "create yaml test script" --body "Create a GitHub Actions YAML workflow." --label "enhancement" --assignee "@me"
-  174  gh issue list
-  175  ls 
-  176  git add .
-  177  git commit -m "first commit"
-  178  git push
-  179  branch -m main
-  180  git branch -m main
-  181  git push --set-upstream origin main
-  182  ls
-  183  ls .github
-  184  vi basictests.yml
-  185  ls
-  186  ls -a
-  187  mkdir -p .github/workflows
-  188  man mkdir
-  189  mkdir --help
-  190  ls
-  191  ls -a
-  192  cd .github/
-  193  ls
-  194  cd workflows/
-  195  ls
-  196  vi basictests.yml
-  197  ls ../..
-  198  cd ../..
-  199  ls
-  200  git add .
-  201  git commit -m "basic YML"
-  202  git push
-  203  ls
-  204  vi validate-data.py 
-  205  git add .
-  206  gh issue vieq
-  207  gh issue view
-  208  gh issues view
-  209  gh issue view
-  210  gh issue 
-  211  gh issue list
-  212  git commit -m "fixed #2"
-  213  gh issue list
-  214  git push
-  215  gh issue list
-  216  gh issue create  --title "create yalm test script"  --body "Create project view" --label "enhacement"  --assignee "@me"
-  217  gh issue create  --title "create yalm test script"  --body "Create project view" --label "enhancement"  --assignee "@me"
-  218  gh issue list 
-  219  branch test 
-  220  git branch test  
-  221  git branch 
-  222  cd .github/workflows/
-  223  ls
-  224  cat basictests.yml 
-  225  cat ../../validate-data.py 
-  226  ls
-  227  vi basictests.yml 
-  228  ls
-  229  cd ../..
-  230  git add .
-  231  gh issue list
-  232  git commit -m "fixed #3"
-  233  git push
-  234  ls
-  235  gh issue create  --title "create test branch"  --body "Create branch" --label "enhancement"  --assignee "@me"
-  236  gh issue list
-  237  git switch test 
-  238  ls
-  239  vi validate-data.py 
-  240  ls
-  241  git add . 
-  242  git commit -m "fixed #5"
-  243  git push 
-  244  git push --set-upstream origin test
-  245  git branch
-  246  vi .github/workflows/basictests.yml 
-  247  cd ..
-  248  ls
-  249  cd -
-  250  vi validate-data.py 
-  251  git add .
-  252  git commit -m "version2 .py file"
-  253  git push
-  254  history > history.txt
-  255  vi validate-data.py 
-  256  git add .
-  257  git commit -m "version3 .py file"
-  258  git push
-  259  history > history.txt
-  260  git switch main 
-  261  git merge test 
-  262  git branch 
-  263  git add .
-  264  git commit -m "version4 .py file"
-  265  git push
-  266  git switch main 
-  267  git merge test 
-  268  git push
-  269  git log --oneline
-  270  git log --oneline --graph
-  271  ls
-  272  cd devops/
-  273  ls
-  274  mkdir all_ca
-  275  mv C* all_ca/
-  276  mv git_github_commands_cheat_sheet.txt all_ca/
-  277  ls
-  278  mkdir week11
-  279  ls
-  280  cd week
-  281  cd week11
-  282  git --version 
-  283  git init 
-  284  git branch -m main
-  285  gh --version
-  286  gh auth login
-  287  gh auth status
-  288  gh repo create lab11 --public
-  289  gh repo view lab11
-  290  git clone https://github.com/Jose-L0-M4/lab11.git
-  291  ls
-  292  cd lab11/
-  293  pwd
-  294  Vi index.html
-  295  vi index.html
-  296  cat index.html 
-  297  mkdir -p .github/workflows
-  298  vi .github/workflows/cicd.yml
-  299  find . -maxdepth 4 -type f
-  300  cat .github/workflows/cicd.yml
-  301  git remote 
-  302  git remote rm 
-  303  git remote rm origin 
-  304  git remote add git@github.com:Jose-L0-M4/lab11.git
-  305  git remote add origin  git@github.com:Jose-L0-M4/lab11.git
-  306  git add .
-  307  git commit -m "cicd v1"
-  308  git push origin main
-  309  vi index.html 
-  310  git add index.html 
-  311  git commit -m "cicd v2"
-  312  git push origin main
-  313  git pull 
-  314  git pull oringin main
-  315  git pull origin main
-  316  git config pull.rebase false
-  317  git push origin main
-  318  git pull --rebase origin main
-  319  git push origin main
-  320  ls
-  321  vi index.html 
-  322  git add index.html
-  323  git commit -m "cicd-v3"
-  324  git push origin main
-  325  vi bash-ci.yml
-  326  vi .github/workflows/bash-ci.yml
-  327  git add .
-  328  git commit -m "bash file v1"
-  329  git push origin main
-  330  bash hello.sh Jose
-  331  ls
-  332  vi hello.sh
-  333  ls bash-ci.yml 
-  334  cat bash-ci.yml 
-  335  rm bash-ci.yml 
-  336  bash hello.sh Jose
-  337  bash hello.sh
-  338  git add .
-  339  git commit -m "bash file v2"
-  340  git push origin main
-  341  vi hello.sh 
-  342  git add hello.sh
-  343  git commit -m "fix bash script"
-  344  git push origin main
-  345  vi hello.sh 
-  346  shellcheck hello.sh
-  347  head -n 3 hello.sh
-  348  vi hello.sh 
-  349  git add hello.sh
-  350  git commit -m "fix bash script"
-  351  git push origin main
-  352  mongosh "mongodb+srv://cluster0.h6p9mws.mongodb.net/" --apiVersion 1 --username X00220311
-  353  icanhazip.com
-  354  curl icanhazip.com
-  355  mongosh "mongodb+srv://cluster0.h6p9mws.mongodb.net/" --apiVersion 1 --username X00220311
-  356  mongosh "mongodb+srv://cluster0.i5pemok.mongodb.net/" --apiVersion 1 --username X00220311
-  357  docker run -d --name cb-lab -p 8080:8091 -p 8092-8096:8092-8096 -p 11210:11210
-  358  couchbase:latest
-  359  docker run -d --name cb-lab -p 8080:8091 -p 8092-8096:8092-8096 -p 11210:11210
-  360  couchbase:latest
-  361  docker run -d --name cb-lab -p 8080:8091 -p 8092-8096:8092-8096 -p 11210:11210
-  362  couchbase:latest
-  363  docker run -d --name cb-lab -p 8080:8091 -p 8092-8096:8092-8096 -p 11210:11210
-  364  couchbase:latest
-  365  docker run -d --name cb-lab -p 8080:8091 -p 8092-8096:8092-8096 -p 11210:11210 couchbase:latest
-  366  docher ps 
-  367  docker ps 
-  368  docker exec -it cb-lab cbc cat hotel_tallaght_01 -U couchbase://localhost/travel-sample -u
-  369  Administrator -P password --scope inventory --collection hotel
-  370  docker exec -it cb-lab cbc cat hotel_tallaght_01 -U couchbase://localhost/travel-sample -u Administrator -P password --scope inventory --collection hotel
-  371  docker ps
-  372  docker exec -it cb-lab cbc cat hotel_tallaght_01 -U couchbase://localhost/travel-sample -u Admin -P password --scope inventory --collection hotel
-  373  docker ps
-  374  docker exec -it cb-lab cbc cat hotel_tallaght_01 -U couchbase://localhost/travel-sample -u
-  375  Administrator -P password --scope inventory --collection hotel
-  376  docker exec -it cb-lab cbc cat hotel_tallaght_01 -U couchbase://localhost/travel-sample -u
-  377  Admin -P password --scope inventory --collection hotel
-  378  docker exec -i cb-lab cbc create hotel_dublin_02 -V '{"type":"hotel","name":"Liffey View
-  379  Inn","city":"Dublin","country":"Ireland","rating":4.2,"rooms_available":15}' -U couchbase://localhost/travel-sample -u Administrator -P password --scope inventory --
-  380  collection hote
-  381  docker exec -i cb-lab cbc create hotel_dublin_02 -V '{"type":"hotel","name":"Liffey View Inn","city":"Dublin","country":"Ireland","rating":4.2,"rooms_available":15}' -U couchbase://localhost/travel-sample -u Administrator -P password --scope inventory --collection hotel
-  382  docker exec -i cb-lab cbc create hotel_dublin_02 -V '{"type":"hotel","name":"Liffey View Inn","city":"Dublin","country":"Ireland","rating":4.2,"rooms_available":15}' -U couchbase://localhost/travel-sample -u Admin -P password --scope inventory --collection hotel
-  383  docker exec -it cb-lab cbc cat hotel_tallaght_01 -U couchbase://localhost/travel-sample -u
-  384  docker exec -it cb-lab cbc cat hotel_tallaght_01 -U couchbase://localhost/travel-sample -u Admin -P password --scope inventory --collection hotel
-  385  ocker exec -i cb-lab cbc upsert hotel_dublin_02 -V '{"type":"hotel","name":"Liffey View
-  386  Inn","city":"Dublin","country":"Ireland","rating":4.4,"rooms_available":12}' -U couchbase://localhost/travel-sample -u Admin -P password --scope inventory --
-  387  collection
-  388  docker exec -i cb-lab cbc upsert hotel_dublin_02 -V '{"type":"hotel","name":"Liffey View
-  389  Inn","city":"Dublin","country":"Ireland","rating":4.4,"rooms_available":12}' -U couchbase://localhost/travel-sample -u Admin -P password --scope inventory --
-  390  collection hot
-  391  docker exec -i cb-lab cbc upsert hotel_dublin_02 -V '{"type":"hotel","name":"Liffey View
-  392  Inn","city":"Dublin","country":"Ireland","rating":4.4,"rooms_available":12}' -U couchbase://localhost/travel-sample -u Admin -P password --scope inventory --
-  393  collection hotel
-  394  docker exec -it cb-lab cbc cat hotel_dublin_02 -U couchbase://localhost/travel-sample -u Administrator -P password --scope inventory --collection hotel
-  395  docker exec -it cb-lab cbc cat hotel_dublin_02 -U couchbase://localhost/travel-sample -u Admin -P password --scope inventory --collection hotel
-  396  docker exec -it cb-lab cbc cat hotel_dublin_02 -U couchbase://localhost/travel-sample -u Adm
-  397  in -P password --scope inventory --collection hotel
-  398  hotel_dublin_02      CAS=0x18ecda031abb0000, Flags=0x0, Size=111, Datatype=0x01(JSON)
-  399  {"type":"hotel","name":"Liffey View Inn","city":"Dublin","country":"Ireland","rating":4.4,"rooms_available":12}
-  400  docker exec -i cb-lab cbc upsert hotel_dublin_02 -V '{"type":"hotel","name":"Liffey View Inn","city":"Dublin","country":"Ireland","rating":4.4,"rooms_available":12}' -U couchbase://localhost/travel-sample -u Admin -P password --scope inventory --collection hotel
-  401  docker exec -it cb-lab cbc --help
-  402  docker exec -it cb-lab cbc --version
-  403  docker exec -it cb-lab cbc --help
-  404  docker exec -i cb-lab cbc create hotel_dublin_02 -V '{"type":"hotel","name":"Liffey View Inn","city":"Dublin","country":"Ireland","rating":4.4,"rooms_available":12}' -U couchbase://localhost/travel-sample -u Admin -P password --scope inventory --collection hotel
-  405  docker exec -i cb-lab cbc create hotel_dublin_02 -V '{"type":"hotel","name":"Liffey View Inn","city":"Dublin","country":"Ireland","rating":4.4,"rooms_available":12}' -U couchbase://localhost/travel-sample -u Admin -P password --scope inventory --collection hotel
-  406  docker exec -it cb-lab cbc cat hotel_dublin_02 -U couchbase://localhost/travel-sample -u Admin -P password --scope inventory --collection hotel
-  407  docker exec -it cb-lab cbc cat promo_dublin_flash -U couchbase://localhost/travel-sample -u Admin -P password --scope inventory --collection hotel
-  408  docker exec -it cb-lab cbc cat promo_dublin_flash -U couchbase://localhost/travel-sample -u Admin -P password --scope inventory --
-  409  collection hotel
-  410  docker exec -it cb-lab cbc rm hotel_dublin_02 -U couchbase://localhost/travel-sample -u Admin -P password --scope inventory --
-  411  collection hotel
-  412  docker exec -it cb-lab cbc rm hotel_dublin_02 -U couchbase://localhost/travel-sample -u Admin -P password --scope inventory --collection hotel
-  413  docker exec -it cb-lab cbc cat hotel_dublin_02 -U couchbase://localhost/travel-sample -u Admin -P password --scope inventory --collection hotel
-  414  docker exec -it cb-lab cbc rm hotel_dublin_02 -U couchbase://localhost/travel-sample -u Admin -P password --scope inventory --collection hotel
-  415  docker exec -it cb-lab cbc rm hotel_dublin_02 -U couchbase://localhost/travel-sample -u Admin -P password
-  416  docker exec -it cb-lab cbc cat hotel_dublin_02 -U couchbase://localhost/travel-sample -u Admin -P password --scope inventory --collection hotel
-  417  docker exec -it cb-lab cbc rm hotel_dublin_02 -U couchbase://localhost/travel-sample -u Admin -P password --scope inventory --collection hotel
-  418  docker exec -it cb-lab cbc cat hotel_dublin_02 -U couchbase://localhost/travel-sample -u Admin -P password --scope inventory --collection hotel
-  419  docker exec -it cb-lab cbq -u Administrator -p password -s "SELECT name FROM \`travel-
-  420  sample\`.inventory.hotel WHERE city = 'Dublin';"
-  421  docker exec -it cb-lab cbq -u Admin -p password -s "SELECT name FROM \`travel-
-  422  sample\`.inventory.hotel WHERE city = 'Dublin';"
-  423  docker exec -it cb-lab cbc -u Admin -p password -s "SELECT name FROM \`travel-
-  424  sample\`.inventory.hotel WHERE city = 'Dublin';"
-  425  docker exec -it cb-lab cbq -u Admin -p password -s "SELECT name FROM \`travel-
-  426  sample\`.inventory.hotel WHERE city = 'Dublin';"
-  427  docker ps
-  428  docker rm -f cb-lab
-  429  docker ps
-  430  mongosh "mongodb+srv://cluster0.m9edmc3.mongodb.net/" --apiVersion 1 --username X00220311
-  431  icanhazip.com
-  432  curl icanhazip.com
-  433  mongosh "mongodb+srv://cluster0.m9edmc3.mongodb.net/" --apiVersion 1 --username X00220311
-  434  curl icanhazip.com
-  435  mongosh "mongodb+srv://cluster0.m9edmc3.mongodb.net/" --apiVersion 1 --username X00220311
-  436  vmongosh "mongodb+srv://X00220311:database01@cluster0.m9edmc3.mongodb.net/crypto_market" --file crypto_market_intelligence.nosql
-  437  mongosh "mongodb+srv://X00220311:database01@cluster0.m9edmc3.mongodb.net/crypto_market" --file crypto_market_intelligence.nosql
-  438  mongosh "mongodb+srv://X00220311:database01@cluster0.m9edmc3.mongodb.net/crypto_market" --file ./crypto_market_intelligence.nosql
-  439  pwd
-  440  touch crypto_market_intelli
-  441  gence.nosql
-  442  touch crypto_market_intelligence.nosql
-  443  mongosh "mongodb+srv://X00220311:database01@cluster0.m9edmc3.mongodb.net/crypto_market" --file ./crypto_market_intelligence.nosql
-  444  cat crypto_market_intelli
+  127  git add .
+  128  git commit -m "basic YML"
+  129  git push
+  130  ls
+  131  vi validate-data.py 
+  132  git add .
+  133  gh issue vieq
+  134  gh issue view
+  135  gh issues view
+  136  gh issue view
+  137  gh issue 
+  138  gh issue list
+  139  git commit -m "fixed #2"
+  140  gh issue list
+  141  git push
+  142  gh issue list
+  143  gh issue create  --title "create yalm test script"  --body "Create project view" --label "enhacement"  --assignee "@me"
+  144  gh issue create  --title "create yalm test script"  --body "Create project view" --label "enhancement"  --assignee "@me"
+  145  gh issue list 
+  146  branch test 
+  147  git branch test  
+  148  git branch 
+  149  cd .github/workflows/
+  150  ls
+  151  cat basictests.yml 
+  152  cat ../../validate-data.py 
+  153  ls
+  154  vi basictests.yml 
+  155  ls
+  156  cd ../..
+  157  git add .
+  158  gh issue list
+  159  git commit -m "fixed #3"
+  160  git push
+  161  ls
+  162  gh issue create  --title "create test branch"  --body "Create branch" --label "enhancement"  --assignee "@me"
+  163  gh issue list
+  164  git switch test 
+  165  ls
+  166  vi validate-data.py 
+  167  ls
+  168  git add . 
+  169  git commit -m "fixed #5"
+  170  git push 
+  171  git push --set-upstream origin test
+  172  git branch
+  173  vi .github/workflows/basictests.yml 
+  174  cd ..
+  175  ls
+  176  cd -
+  177  vi validate-data.py 
+  178  git add .
+  179  git commit -m "version2 .py file"
+  180  git push
+  181  history > history.txt
+  182  vi validate-data.py 
+  183  git add .
+  184  git commit -m "version3 .py file"
+  185  git push
+  186  history > history.txt
+  187  git switch main 
+  188  git merge test 
+  189  git branch 
+  190  git add .
+  191  git commit -m "version4 .py file"
+  192  git push
+  193  git switch main 
+  194  git merge test 
+  195  git push
+  196  git log --oneline
+  197  git log --oneline --graph
+  198  ls
+  199  cd devops/
+  200  ls
+  201  mkdir all_ca
+  202  mv C* all_ca/
+  203  mv git_github_commands_cheat_sheet.txt all_ca/
+  204  ls
+  205  mkdir week11
+  206  ls
+  207  cd week
+  208  cd week11
+  209  git --version 
+  210  git init 
+  211  git branch -m main
+  212  gh --version
+  213  gh auth login
+  214  gh auth status
+  215  gh repo create lab11 --public
+  216  gh repo view lab11
+  217  git clone https://github.com/Jose-L0-M4/lab11.git
+  218  ls
+  219  cd lab11/
+  220  pwd
+  221  Vi index.html
+  222  vi index.html
+  223  cat index.html 
+  224  mkdir -p .github/workflows
+  225  vi .github/workflows/cicd.yml
+  226  find . -maxdepth 4 -type f
+  227  cat .github/workflows/cicd.yml
+  228  git remote 
+  229  git remote rm 
+  230  git remote rm origin 
+  231  git remote add git@github.com:Jose-L0-M4/lab11.git
+  232  git remote add origin  git@github.com:Jose-L0-M4/lab11.git
+  233  git add .
+  234  git commit -m "cicd v1"
+  235  git push origin main
+  236  vi index.html 
+  237  git add index.html 
+  238  git commit -m "cicd v2"
+  239  git push origin main
+  240  git pull 
+  241  git pull oringin main
+  242  git pull origin main
+  243  git config pull.rebase false
+  244  git push origin main
+  245  git pull --rebase origin main
+  246  git push origin main
+  247  ls
+  248  vi index.html 
+  249  git add index.html
+  250  git commit -m "cicd-v3"
+  251  git push origin main
+  252  vi bash-ci.yml
+  253  vi .github/workflows/bash-ci.yml
+  254  git add .
+  255  git commit -m "bash file v1"
+  256  git push origin main
+  257  bash hello.sh Jose
+  258  ls
+  259  vi hello.sh
+  260  ls bash-ci.yml 
+  261  cat bash-ci.yml 
+  262  rm bash-ci.yml 
+  263  bash hello.sh Jose
+  264  bash hello.sh
+  265  git add .
+  266  git commit -m "bash file v2"
+  267  git push origin main
+  268  vi hello.sh 
+  269  git add hello.sh
+  270  git commit -m "fix bash script"
+  271  git push origin main
+  272  vi hello.sh 
+  273  shellcheck hello.sh
+  274  head -n 3 hello.sh
+  275  vi hello.sh 
+  276  git add hello.sh
+  277  git commit -m "fix bash script"
+  278  git push origin main
+  279  mongosh "mongodb+srv://cluster0.h6p9mws.mongodb.net/" --apiVersion 1 --username X00220311
+  280  icanhazip.com
+  281  curl icanhazip.com
+  282  mongosh "mongodb+srv://cluster0.h6p9mws.mongodb.net/" --apiVersion 1 --username X00220311
+  283  mongosh "mongodb+srv://cluster0.i5pemok.mongodb.net/" --apiVersion 1 --username X00220311
+  284  docker run -d --name cb-lab -p 8080:8091 -p 8092-8096:8092-8096 -p 11210:11210
+  285  couchbase:latest
+  286  docker run -d --name cb-lab -p 8080:8091 -p 8092-8096:8092-8096 -p 11210:11210
+  287  couchbase:latest
+  288  docker run -d --name cb-lab -p 8080:8091 -p 8092-8096:8092-8096 -p 11210:11210
+  289  couchbase:latest
+  290  docker run -d --name cb-lab -p 8080:8091 -p 8092-8096:8092-8096 -p 11210:11210
+  291  couchbase:latest
+  292  docker run -d --name cb-lab -p 8080:8091 -p 8092-8096:8092-8096 -p 11210:11210 couchbase:latest
+  293  docher ps 
+  294  docker ps 
+  295  docker exec -it cb-lab cbc cat hotel_tallaght_01 -U couchbase://localhost/travel-sample -u
+  296  Administrator -P password --scope inventory --collection hotel
+  297  docker exec -it cb-lab cbc cat hotel_tallaght_01 -U couchbase://localhost/travel-sample -u Administrator -P password --scope inventory --collection hotel
+  298  docker ps
+  299  docker exec -it cb-lab cbc cat hotel_tallaght_01 -U couchbase://localhost/travel-sample -u Admin -P password --scope inventory --collection hotel
+  300  docker ps
+  301  docker exec -it cb-lab cbc cat hotel_tallaght_01 -U couchbase://localhost/travel-sample -u
+  302  Administrator -P password --scope inventory --collection hotel
+  303  docker exec -it cb-lab cbc cat hotel_tallaght_01 -U couchbase://localhost/travel-sample -u
+  304  Admin -P password --scope inventory --collection hotel
+  305  docker exec -i cb-lab cbc create hotel_dublin_02 -V '{"type":"hotel","name":"Liffey View
+  306  Inn","city":"Dublin","country":"Ireland","rating":4.2,"rooms_available":15}' -U couchbase://localhost/travel-sample -u Administrator -P password --scope inventory --
+  307  collection hote
+  308  docker exec -i cb-lab cbc create hotel_dublin_02 -V '{"type":"hotel","name":"Liffey View Inn","city":"Dublin","country":"Ireland","rating":4.2,"rooms_available":15}' -U couchbase://localhost/travel-sample -u Administrator -P password --scope inventory --collection hotel
+  309  docker exec -i cb-lab cbc create hotel_dublin_02 -V '{"type":"hotel","name":"Liffey View Inn","city":"Dublin","country":"Ireland","rating":4.2,"rooms_available":15}' -U couchbase://localhost/travel-sample -u Admin -P password --scope inventory --collection hotel
+  310  docker exec -it cb-lab cbc cat hotel_tallaght_01 -U couchbase://localhost/travel-sample -u
+  311  docker exec -it cb-lab cbc cat hotel_tallaght_01 -U couchbase://localhost/travel-sample -u Admin -P password --scope inventory --collection hotel
+  312  ocker exec -i cb-lab cbc upsert hotel_dublin_02 -V '{"type":"hotel","name":"Liffey View
+  313  Inn","city":"Dublin","country":"Ireland","rating":4.4,"rooms_available":12}' -U couchbase://localhost/travel-sample -u Admin -P password --scope inventory --
+  314  collection
+  315  docker exec -i cb-lab cbc upsert hotel_dublin_02 -V '{"type":"hotel","name":"Liffey View
+  316  Inn","city":"Dublin","country":"Ireland","rating":4.4,"rooms_available":12}' -U couchbase://localhost/travel-sample -u Admin -P password --scope inventory --
+  317  collection hot
+  318  docker exec -i cb-lab cbc upsert hotel_dublin_02 -V '{"type":"hotel","name":"Liffey View
+  319  Inn","city":"Dublin","country":"Ireland","rating":4.4,"rooms_available":12}' -U couchbase://localhost/travel-sample -u Admin -P password --scope inventory --
+  320  collection hotel
+  321  docker exec -it cb-lab cbc cat hotel_dublin_02 -U couchbase://localhost/travel-sample -u Administrator -P password --scope inventory --collection hotel
+  322  docker exec -it cb-lab cbc cat hotel_dublin_02 -U couchbase://localhost/travel-sample -u Admin -P password --scope inventory --collection hotel
+  323  docker exec -it cb-lab cbc cat hotel_dublin_02 -U couchbase://localhost/travel-sample -u Adm
+  324  in -P password --scope inventory --collection hotel
+  325  hotel_dublin_02      CAS=0x18ecda031abb0000, Flags=0x0, Size=111, Datatype=0x01(JSON)
+  326  {"type":"hotel","name":"Liffey View Inn","city":"Dublin","country":"Ireland","rating":4.4,"rooms_available":12}
+  327  docker exec -i cb-lab cbc upsert hotel_dublin_02 -V '{"type":"hotel","name":"Liffey View Inn","city":"Dublin","country":"Ireland","rating":4.4,"rooms_available":12}' -U couchbase://localhost/travel-sample -u Admin -P password --scope inventory --collection hotel
+  328  docker exec -it cb-lab cbc --help
+  329  docker exec -it cb-lab cbc --version
+  330  docker exec -it cb-lab cbc --help
+  331  docker exec -i cb-lab cbc create hotel_dublin_02 -V '{"type":"hotel","name":"Liffey View Inn","city":"Dublin","country":"Ireland","rating":4.4,"rooms_available":12}' -U couchbase://localhost/travel-sample -u Admin -P password --scope inventory --collection hotel
+  332  docker exec -i cb-lab cbc create hotel_dublin_02 -V '{"type":"hotel","name":"Liffey View Inn","city":"Dublin","country":"Ireland","rating":4.4,"rooms_available":12}' -U couchbase://localhost/travel-sample -u Admin -P password --scope inventory --collection hotel
+  333  docker exec -it cb-lab cbc cat hotel_dublin_02 -U couchbase://localhost/travel-sample -u Admin -P password --scope inventory --collection hotel
+  334  docker exec -it cb-lab cbc cat promo_dublin_flash -U couchbase://localhost/travel-sample -u Admin -P password --scope inventory --collection hotel
+  335  docker exec -it cb-lab cbc cat promo_dublin_flash -U couchbase://localhost/travel-sample -u Admin -P password --scope inventory --
+  336  collection hotel
+  337  docker exec -it cb-lab cbc rm hotel_dublin_02 -U couchbase://localhost/travel-sample -u Admin -P password --scope inventory --
+  338  collection hotel
+  339  docker exec -it cb-lab cbc rm hotel_dublin_02 -U couchbase://localhost/travel-sample -u Admin -P password --scope inventory --collection hotel
+  340  docker exec -it cb-lab cbc cat hotel_dublin_02 -U couchbase://localhost/travel-sample -u Admin -P password --scope inventory --collection hotel
+  341  docker exec -it cb-lab cbc rm hotel_dublin_02 -U couchbase://localhost/travel-sample -u Admin -P password --scope inventory --collection hotel
+  342  docker exec -it cb-lab cbc rm hotel_dublin_02 -U couchbase://localhost/travel-sample -u Admin -P password
+  343  docker exec -it cb-lab cbc cat hotel_dublin_02 -U couchbase://localhost/travel-sample -u Admin -P password --scope inventory --collection hotel
+  344  docker exec -it cb-lab cbc rm hotel_dublin_02 -U couchbase://localhost/travel-sample -u Admin -P password --scope inventory --collection hotel
+  345  docker exec -it cb-lab cbc cat hotel_dublin_02 -U couchbase://localhost/travel-sample -u Admin -P password --scope inventory --collection hotel
+  346  docker exec -it cb-lab cbq -u Administrator -p password -s "SELECT name FROM \`travel-
+  347  sample\`.inventory.hotel WHERE city = 'Dublin';"
+  348  docker exec -it cb-lab cbq -u Admin -p password -s "SELECT name FROM \`travel-
+  349  sample\`.inventory.hotel WHERE city = 'Dublin';"
+  350  docker exec -it cb-lab cbc -u Admin -p password -s "SELECT name FROM \`travel-
+  351  sample\`.inventory.hotel WHERE city = 'Dublin';"
+  352  docker exec -it cb-lab cbq -u Admin -p password -s "SELECT name FROM \`travel-
+  353  sample\`.inventory.hotel WHERE city = 'Dublin';"
+  354  docker ps
+  355  docker rm -f cb-lab
+  356  docker ps
+  357  mongosh "mongodb+srv://cluster0.m9edmc3.mongodb.net/" --apiVersion 1 --username X00220311
+  358  icanhazip.com
+  359  curl icanhazip.com
+  360  mongosh "mongodb+srv://cluster0.m9edmc3.mongodb.net/" --apiVersion 1 --username X00220311
+  361  curl icanhazip.com
+  362  mongosh "mongodb+srv://cluster0.m9edmc3.mongodb.net/" --apiVersion 1 --username X00220311
+  363  vmongosh "mongodb+srv://X00220311:database01@cluster0.m9edmc3.mongodb.net/crypto_market" --file crypto_market_intelligence.nosql
+  364  mongosh "mongodb+srv://X00220311:database01@cluster0.m9edmc3.mongodb.net/crypto_market" --file crypto_market_intelligence.nosql
+  365  mongosh "mongodb+srv://X00220311:database01@cluster0.m9edmc3.mongodb.net/crypto_market" --file ./crypto_market_intelligence.nosql
+  366  pwd
+  367  touch crypto_market_intelli
+  368  gence.nosql
+  369  touch crypto_market_intelligence.nosql
+  370  mongosh "mongodb+srv://X00220311:database01@cluster0.m9edmc3.mongodb.net/crypto_market" --file ./crypto_market_intelligence.nosql
+  371  cat crypto_market_intelli
+  372  ls
+  373  rm crypto_market_intelli
+  374  mv crypto_market_intelligence.nosql adv_database/
+  375  cd adv_database/
+  376  ls
+  377  mkdir CA2
+  378  mv crypto_market_intelligence.nosql CA2/
+  379  cd CA2/
+  380  cat crypto_market_intelligence.nosql 
+  381  mongosh "mongodb+srv://X00220311:database01@cluster0.m9edmc3.mongodb.net/crypto_market" --file ./crypto_market_intelligence.nosql
+  382  cat crypto_market_intelligence.nosql 
+  383  ls -lh crypto_market_intelligence.nosql
+  384  mongosh "mongodb+srv://X00220311:database01@cluster0.m9edmc3.mongodb.net/crypto_market" --file ./crypto_market_intelligence.nosql
+  385  mongosh "mongodb+srv://X00220311:database1@cluster0.m9edmc3.mongodb.net/crypto_market" --file ./crypto_market_intelligence.nosql
+  386  mongosh "mongodb+srv://X00220311:database01@cluster0.m9edmc3.mongodb.net" --file ./crypto_market_intelligence.nosql
+  387  cat crypto_market_intelligence.nosql 
+  388  vi crypto_market_intelligence.nosql 
+  389  mongosh "mongodb+srv://X00220311:database01@cluster0.m9edmc3.mongodb.net" --file ./crypto_market_intelligence.nosql
+  390  cat crypto_market_intelligence.nosql 
+  391  mongosh "mongodb+srv://X00220311:database01@cluster0.m9edmc3.mongodb.net/crypto_market" --file ./crypto_market_intelligence.nosql
+  392  cat crypto_market_intelligence.nosql 
+  393  mongosh "YOUR_CONNECTION_STRING" --file ./crypto_market_intelligence.nosql
+  394  mongosh "mongodb+srv://cluster0.m9edmc3.mongodb.net/crypto_market" --file ./crypto_market_intelligence.nosql
+  395  curl icanhazip.com
+  396  mongosh "mongodb+srv://cluster0.m9edmc3.mongodb.net/crypto_market" --file ./crypto_market_intelligence.nosql
+  397  cat crypto_market_intelligence.nosql 
+  398  curl icanhazip.com
+  399  mongosh "YOUR_CONNECTION_STRING" --file ./crypto_market_intelligence.nosqlmongosh "mongodb+srv://cluster0.m9edmc3.mongodb.net/" --apiVersion 1 --username X00220311
+  400  mongosh "mongodb+srv://cluster0.m9edmc3.mongodb.net/" --apiVersion 1 --username X00220311
+  401  curl icanhazip.com
+  402  ls
+  403  cat lab_ 
+  404  ls lab_ 
+  405  rm lab_ 
+  406  cd devops/
+  407  ls
+  408  cd all_ca/
+  409  ls
+  410  mv * firstCA
+  411  mkdir CA1_dir
+  412  mv * CA1_dir/
+  413  mv CA1 CA  CA1_dir/
+  414  mv CA1 CA1_dir/
+  415  ls
+  416  ls CA1_dir/
+  417  mkdir CA2_dir/
+  418  mv CA1_dir/git_github_commands_cheat_sheet.txt ..
+  419  cd ../..
+  420  mv gh_git_important_commands.txt devops/all_ca/
+  421  cd devops/all_ca/
+  422  cat gh_git_important_commands.txt 
+  423  git push an
+  424  git push man
+  425  git help
+  426  git help -a
+  427  git help -g
+  428  ls
+  429  cd devops/
+  430  ls
+  431  ls all_ca/
+  432  cat git_github_commands_cheat_sheet.txt 
+  433  cd devops/
+  434  cd a
+  435  cd all_ca/
+  436  cat gh_git_important_commands.txt 
+  437  cd devops/
+  438  cd all_ca/
+  439  git branch
+  440  ls
+  441  cd CA2_dir/
+  442  ls
+  443  cd ..
+  444  vi docker_cm.txt
   445  ls
-  446  rm crypto_market_intelli
-  447  mv crypto_market_intelligence.nosql adv_database/
-  448  cd adv_database/
-  449  ls
-  450  mkdir CA2
-  451  mv crypto_market_intelligence.nosql CA2/
-  452  cd CA2/
-  453  cat crypto_market_intelligence.nosql 
-  454  mongosh "mongodb+srv://X00220311:database01@cluster0.m9edmc3.mongodb.net/crypto_market" --file ./crypto_market_intelligence.nosql
-  455  cat crypto_market_intelligence.nosql 
-  456  ls -lh crypto_market_intelligence.nosql
-  457  mongosh "mongodb+srv://X00220311:database01@cluster0.m9edmc3.mongodb.net/crypto_market" --file ./crypto_market_intelligence.nosql
-  458  mongosh "mongodb+srv://X00220311:database1@cluster0.m9edmc3.mongodb.net/crypto_market" --file ./crypto_market_intelligence.nosql
-  459  mongosh "mongodb+srv://X00220311:database01@cluster0.m9edmc3.mongodb.net" --file ./crypto_market_intelligence.nosql
-  460  cat crypto_market_intelligence.nosql 
-  461  vi crypto_market_intelligence.nosql 
-  462  mongosh "mongodb+srv://X00220311:database01@cluster0.m9edmc3.mongodb.net" --file ./crypto_market_intelligence.nosql
-  463  cat crypto_market_intelligence.nosql 
-  464  mongosh "mongodb+srv://X00220311:database01@cluster0.m9edmc3.mongodb.net/crypto_market" --file ./crypto_market_intelligence.nosql
-  465  cat crypto_market_intelligence.nosql 
-  466  mongosh "YOUR_CONNECTION_STRING" --file ./crypto_market_intelligence.nosql
-  467  mongosh "mongodb+srv://cluster0.m9edmc3.mongodb.net/crypto_market" --file ./crypto_market_intelligence.nosql
-  468  curl icanhazip.com
-  469  mongosh "mongodb+srv://cluster0.m9edmc3.mongodb.net/crypto_market" --file ./crypto_market_intelligence.nosql
-  470  cat crypto_market_intelligence.nosql 
-  471  curl icanhazip.com
-  472  mongosh "YOUR_CONNECTION_STRING" --file ./crypto_market_intelligence.nosqlmongosh "mongodb+srv://cluster0.m9edmc3.mongodb.net/" --apiVersion 1 --username X00220311
-  473  mongosh "mongodb+srv://cluster0.m9edmc3.mongodb.net/" --apiVersion 1 --username X00220311
-  474  curl icanhazip.com
+  446  git clone https://github.com/pearse1104/devopsCA2q1.git
+  447  ls
+  448  mv devopsCA2q1/ CA2_dir/
+  449  cd CA2_dir/
+  450  ls
+  451  ls -a
+  452  mkdir .github/workflows
+  453  ls -al
+  454  mkdir .github
+  455  mkdir .github/workflows
+  456  ls -a 
+  457  mv .github/ devopsCA2q1/
+  458  cd devopsCA2q1/
+  459  ls
+  460  git set-url git@github.com:Jose-L0-M4/DevOpsCA2q1.git
+  461  git remote rm 
+  462  git branch -m main
+  463  git remote add origin git@github.com:Jose-L0-M4/DevOpsCA2q1.git
+  464  git remote 
+  465  git remote rm
+  466  git remote rm origin
+  467  git remote add origin git@github.com:Jose-L0-M4/DevOpsCA2q1.git
+  468  ls
+  469  mv cicd.yml .github/workflows/
+  470  git add 
+  471  git add .
+  472  git commit -m "First commit"
+  473  git push 
+  474  git push --set-upstream origin main
   475  ls
-  476  cat lab_ 
-  477  ls lab_ 
-  478  rm lab_ 
-  479  cd devops/
-  480  ls
-  481  cd all_ca/
-  482  ls
-  483  mv * firstCA
-  484  mkdir CA1_dir
-  485  mv * CA1_dir/
-  486  mv CA1 CA  CA1_dir/
-  487  mv CA1 CA1_dir/
+  476  vi .github/workflows/cicd.yml
+  477  git add .
+  478  git commit -m "second commit"
+  479  git push --set-upstream origin main
+  480  vi .github/workflows/cicd.yml
+  481  git add .
+  482  git commit -m "v3 commit"
+  483  git push 
+  484  vi .github/workflows/cicd.yml
+  485  git add .
+  486  git commit -m "v4 commit"
+  487  git push 
   488  ls
-  489  ls CA1_dir/
-  490  mkdir CA2_dir/
-  491  mv CA1_dir/git_github_commands_cheat_sheet.txt ..
-  492  cd ../..
-  493  mv gh_git_important_commands.txt devops/all_ca/
-  494  cd devops/all_ca/
-  495  cat gh_git_important_commands.txt 
-  496  git push an
-  497  git push man
-  498  git help
-  499  git help -a
-  500  git help -g
-  501  ls
-  502  cd devops/
-  503  ls
-  504  ls all_ca/
-  505  cat git_github_commands_cheat_sheet.txt 
-  506  cd devops/
-  507  cd all_ca/
-  508  git branch
+  489  mkdir q1
+  490  mkdir q2
+  491  mv index.html .github q1/
+  492  ls
+  493  cd q2
+  494  cd ../q1
+  495  whoami > Me.txt
+  496  history > History.txt
+  497  git add . 
+  498  git commit "v5 commit"
+  499  git commit -m "v5 commit"
+  500  git push 
+  501  ls 
+  502  git add History.txt Me.txt 
+  503  git commit -m "v6  commit"
+  504  git push 
+  505  cd ../q2/
+  506  git clone https://github.com/pearse1104/devopsCA2q2.git
+  507  cd ../..
+  508  git clone https://github.com/pearse1104/devopsCA2q2.git
   509  ls
-  510  cd CA2_dir/
-  511  ls
-  512  cd ..
-  513  vi docker_cm.txt
-  514  ls
-  515  git clone https://github.com/pearse1104/devopsCA2q1.git
+  510  cd devopsCA2q
+  511  cd devopsCA2q2
+  512  ls
+  513  git remote origin
+  514  git remote rm  origin
+  515  git remote add origin git@github.com:Jose-L0-M4/DevOpsCA2q2.git
   516  ls
-  517  mv devopsCA2q1/ CA2_dir/
-  518  cd CA2_dir/
+  517  ls -a
+  518  mkdir .github
   519  ls
   520  ls -a
   521  mkdir .github/workflows
-  522  ls -al
-  523  mkdir .github
-  524  mkdir .github/workflows
-  525  ls -a 
-  526  mv .github/ devopsCA2q1/
-  527  cd devopsCA2q1/
-  528  ls
-  529  git set-url git@github.com:Jose-L0-M4/DevOpsCA2q1.git
-  530  git remote rm 
-  531  git branch -m main
-  532  git remote add origin git@github.com:Jose-L0-M4/DevOpsCA2q1.git
-  533  git remote 
-  534  git remote rm
-  535  git remote rm origin
-  536  git remote add origin git@github.com:Jose-L0-M4/DevOpsCA2q1.git
-  537  ls
-  538  mv cicd.yml .github/workflows/
-  539  git add 
-  540  git add .
-  541  git commit -m "First commit"
-  542  git push 
-  543  git push --set-upstream origin main
-  544  ls
-  545  vi .github/workflows/cicd.yml
-  546  git add .
-  547  git commit -m "second commit"
-  548  git push --set-upstream origin main
-  549  vi .github/workflows/cicd.yml
-  550  git add .
-  551  git commit -m "v3 commit"
-  552  git push 
-  553  vi .github/workflows/cicd.yml
-  554  git add .
-  555  git commit -m "v4 commit"
-  556  git push 
-  557  ls
-  558  mkdir q1
-  559  mkdir q2
-  560  mv index.html .github q1/
-  561  ls
-  562  cd q2
-  563  cd ../q1
-  564  whoami > Me.txt
-  565  history > History.txt
+  522  git add . 
+  523  git commit -m "v1"
+  524  ls
+  525  git add .
+  526  git commit -m "v1"
+  527  git push 
+  528  git push --set-upstream origin main
+  529  mv *.yml .github/workflows/
+  530  git branch BASH-CI
+  531  git branch
+  532  vi .github/workflows/bash-ci.yml 
+  533  git add . 
+  534  git commit 'v2'
+  535  git commit -m 'v2'
+  536  git push 
+  537  vi .github/workflows/bash-ci.yml 
+  538  git add . 
+  539  git commit -m 'v3'
+  540  git push 
+  541  git switch BASH-CI 
+  542  ls
+  543  vi bash-ci.yml 
+  544  git pull 
+  545  git pull origin main
+  546  ls
+  547  vi hello.sh 
+  548  git add . 
+  549  git commit -m 'v1 BASH-CI'
+  550  git push 
+  551  git push --set-upstream origin BASH-CI
+  552  cd ../..
+  553  cd ..
+  554  ls
+  555  ls week9
+  556  cd week9
+  557  ls .github/workflows/basictests.yml 
+  558  cat  .github/workflows/basictests.yml 
+  559  cp .github/workflows/basictests.yml ../all_ca/CA2_dir/ 
+  560  cd ..
+  561  cd all_ca/CA2_dir/
+  562  ls
+  563  cd devopsCA2q2 
+  564  ls
+  565  ls -a
+  566  vi .github/workflows/bash-ci.yml 
+  567  git add . 
+  568  git commit -m 'v2 BASH-CI'
+  569  git push 
+  570  git switch main
+  571  git merge BASH-CI 
+  572  git add .
+  573  git commit -m 'v4'
+  574  git push 
+  575  whoami > Me.txt 
+  576  history > History.txt 
+  577  git add . 
+  578  git commit -m 'v5 '
+  579  git push
+  580  cd ..
+  581  ls
+  582  cd devopsCA2q
+  583  cd devopsCA2q1
+  584  ls -a
+  585  rmdir q2
+  586  rmdir -fs  q2
+  587  rmdir -f  q2
+  588  rmdir -rf  q2
+  589  rmdir --help
+  590  rm -rf q2
+  591  ls
+  592  cd q1
+  593  ls -a
+  594  mv * ..
+  595  rm -rf q1
+  596  vi .github/workflows/cicd.yml 
+  597  git add .
+  598  git commit -m "v6"
+  599  git remote rm origin
+  600  git remote add git@github.com:Jose-L0-M4/DevOpsCA2q1.git
+  601  git remote add main origin git@github.com:Jose-L0-M4/DevOpsCA2q1.git
+  602  git remote add origin git@github.com:Jose-L0-M4/DevOpsCA2q1.git
+  603  git push 
+  604  git push --set-upstream origin main
+  605  ls
+  606  cd ..
+  607  ls
+  608  rm -rf q1
+  609  ls
+  610  cd devops/
+  611  cd all_ca/
+  612  cd d
+  613  ls
+  614  cd CA2_dir/
+  615  cd devopsCA2q1
+  616  ls
+  617  git add .
+  618  git commit -m "v7"
+  619  git push
+  620  ls
+  621  ls -a
+  622  mkdir .github
+  623  mkdir .github/workflows
+  624  vi .github/workflows/cicd.yml
+  625  ls
+  626  history > History.txt 
